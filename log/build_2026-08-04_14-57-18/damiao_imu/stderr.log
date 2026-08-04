@@ -1,0 +1,13 @@
+/home/rp/imu/damiao_imu/src/drivers/damiao/damiao_imu_driver.cpp: In member function ‘void DamiaoIMUDriver::process_frame()’:
+/home/rp/imu/damiao_imu/src/drivers/damiao/damiao_imu_driver.cpp:351:14: error: assigning to an array from an initializer list
+  351 |     euler_   = {sensor_data_.roll, sensor_data_.pitch, sensor_data_.yaw};
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rp/imu/damiao_imu/src/drivers/damiao/damiao_imu_driver.cpp:352:14: error: assigning to an array from an initializer list
+  352 |     quat_    = {sensor_data_.quat_w, sensor_data_.quat_x,
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  353 |                 sensor_data_.quat_y, sensor_data_.quat_z};
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gmake[2]: *** [src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/build.make:76：src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/damiao_imu_driver.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:835：src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake: *** [Makefile:146：all] 错误 2

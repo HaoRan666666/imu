@@ -1,0 +1,1 @@
+/home/rp/imu/build/damiao_imu/rosidl_generator_rs/damiao_imu/rust/src/lib.rs

@@ -1,0 +1,11 @@
+{
+  "package_name": "damiao_imu",
+  "output_dir": "/home/rp/imu/damiao_imu/build/damiao_imu/rosidl_generator_type_description/damiao_imu",
+  "idl_tuples": [
+    "/home/rp/imu/damiao_imu/build/damiao_imu/rosidl_adapter/damiao_imu:msg/DamiaoImuData.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

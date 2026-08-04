@@ -1,0 +1,6 @@
+{
+  "package_name": "damiao_imu",
+  "non_idl_tuples": [
+    "/home/rp/imu/damiao_imu:msg/DamiaoImuData.msg"
+  ]
+}

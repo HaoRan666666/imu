@@ -1,0 +1,59 @@
+[0.000000] (-) TimerEvent: {}
+[0.000164] (damiao_imu) JobQueued: {'identifier': 'damiao_imu', 'dependencies': OrderedDict()}
+[0.000335] (damiao_imu) JobStarted: {'identifier': 'damiao_imu'}
+[0.007875] (damiao_imu) JobProgress: {'identifier': 'damiao_imu', 'progress': 'cmake'}
+[0.010121] (damiao_imu) Command: {'cmd': ['/usr/bin/cmake', '/home/rp/imu/damiao_imu', '-DPython3_EXECUTABLE=/usr/bin/python3.12', '-DPYTHON_EXECUTABLE=/usr/bin/python3.12', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/rp/imu/install/damiao_imu'], 'cwd': '/home/rp/imu/build/damiao_imu', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/rp', 'ANTHROPIC_MODEL': 'deepseek-v4-pro', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'AI_AGENT': 'claude-code_2-1-221_agent', 'USER': 'rp', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","messagesFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8/nls.messages.json","corruptMarkerFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","_cacheRoot":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_resolvedLanguagePackCoreLocation":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8","_corruptedFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.221', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/rp', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-54f496f8-1.12-main.sock', 'ANTHROPIC_DEFAULT_SONNET_MODEL': 'deepseek-v4-pro', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '2141', 'SYSTEMD_EXEC_PID': '2481', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CONDA_ROOT': '/home/rp/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3461', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'rp', 'JOURNAL_STREAM': '10:24769', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rp', 'ANTHROPIC_BASE_URL': 'https://ai-gateway.roboparty.com/anthropic', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTHROPIC_DEFAULT_OPUS_MODEL': 'deepseek-v4-pro', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/rp/.local/bin:/home/rp/.local/bin:/home/rp/miniconda3/bin:/home/rp/miniconda3/condabin:/home/rp/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/rp:@/tmp/.ICE-unix/2450,unix/rp:/tmp/.ICE-unix/2450', 'INVOCATION_ID': 'bb181934eefb4371b83a12fba7871380', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'high', 'DISPLAY': ':1', 'CLAUDE_PID': '4902', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL': 'deepseek-v4-flash', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/rp/miniconda3/bin/python', 'SHELL': '/bin/bash', 'ANTHROPIC_AUTH_TOKEN': 'sk-22wddNM31A3aenJfWzoV2Q', 'MXC_BIN_DIR': '/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': 'd89a03c8-cef3-4220-a4c7-a2c5182c7e04', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rp/imu/build/damiao_imu', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/rp/.config/Code/CachedData/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/rp/.vscode/extensions/anthropic.claude-code-2.1.221-linux-x64/resources/native-binary/claude', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'CONDA_PREFIX': '/home/rp/miniconda3', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '3461'}), 'shell': False}
+[0.051937] (damiao_imu) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099848] (-) TimerEvent: {}
+[0.132456] (damiao_imu) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter \n'}
+[0.183812] (damiao_imu) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.195351] (damiao_imu) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.199909] (-) TimerEvent: {}
+[0.219032] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.224648] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.232910] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.242315] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.285835] (damiao_imu) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.286846] (damiao_imu) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300047] (-) TimerEvent: {}
+[0.343533] (damiao_imu) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.400145] (-) TimerEvent: {}
+[0.414230] (damiao_imu) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.428577] (damiao_imu) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.467971] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.476730] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.500229] (-) TimerEvent: {}
+[0.600369] (-) TimerEvent: {}
+[0.700578] (-) TimerEvent: {}
+[0.800722] (-) TimerEvent: {}
+[0.833364] (damiao_imu) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.900811] (-) TimerEvent: {}
+[1.000911] (-) TimerEvent: {}
+[1.101065] (-) TimerEvent: {}
+[1.201207] (-) TimerEvent: {}
+[1.265658] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.301289] (-) TimerEvent: {}
+[1.401436] (-) TimerEvent: {}
+[1.444878] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.446721] (damiao_imu) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.501516] (-) TimerEvent: {}
+[1.527074] (damiao_imu) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3.12  \n'}
+[1.601601] (-) TimerEvent: {}
+[1.701742] (-) TimerEvent: {}
+[1.743007] (damiao_imu) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:230 (message):\n'}
+[1.743176] (damiao_imu) StderrLine: {'line': b'  Could NOT find Python3 (missing: Development NumPy Development.Module\n'}
+[1.743222] (damiao_imu) StderrLine: {'line': b'  Development.Embed) (found version "3.12.3")\n'}
+[1.743259] (damiao_imu) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.743295] (damiao_imu) StderrLine: {'line': b'  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:600 (_FPHSA_FAILURE_MESSAGE)\n'}
+[1.743331] (damiao_imu) StderrLine: {'line': b'  /usr/share/cmake-3.28/Modules/FindPython/Support.cmake:3862 (find_package_handle_standard_args)\n'}
+[1.743367] (damiao_imu) StderrLine: {'line': b'  /usr/share/cmake-3.28/Modules/FindPython3.cmake:545 (include)\n'}
+[1.743400] (damiao_imu) StderrLine: {'line': b'  /opt/ros/jazzy/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:22 (find_package)\n'}
+[1.743434] (damiao_imu) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[1.743467] (damiao_imu) StderrLine: {'line': b'  /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:280 (ament_execute_extensions)\n'}
+[1.743500] (damiao_imu) StderrLine: {'line': b'  CMakeLists.txt:24 (rosidl_generate_interfaces)\n'}
+[1.743533] (damiao_imu) StderrLine: {'line': b'\n'}
+[1.743566] (damiao_imu) StderrLine: {'line': b'\n'}
+[1.746860] (damiao_imu) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.753553] (damiao_imu) CommandEnded: {'returncode': 1}
+[1.765598] (damiao_imu) JobEnded: {'identifier': 'damiao_imu', 'rc': 1}
+[1.775821] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/rp/imu/build/damiao_imu/rosidl_typesupport_fastrtps_c/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_fastrtps_c.h

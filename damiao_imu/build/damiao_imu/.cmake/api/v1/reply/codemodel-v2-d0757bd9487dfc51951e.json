@@ -1,0 +1,383 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-98e84d514eaf15490670.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						16,
+						17,
+						19,
+						20,
+						21,
+						22,
+						23
+					]
+				},
+				{
+					"build" : "damiao_imu__py",
+					"jsonFile" : "directory-damiao_imu__py-Release-a4cffa4011091dbf8a8b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/damiao_imu/damiao_imu__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "damiao_imu__rs",
+					"jsonFile" : "directory-damiao_imu__rs-Release-248cecf9f1427ebc850f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/damiao_imu/damiao_imu__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				},
+				{
+					"build" : "src",
+					"childIndexes" : 
+					[
+						4,
+						6
+					],
+					"jsonFile" : "directory-src-Release-b6cf2213fc5053b67c22.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src"
+				},
+				{
+					"build" : "src/drivers",
+					"childIndexes" : 
+					[
+						5
+					],
+					"jsonFile" : "directory-src.drivers-Release-7a285a5331bf370e54a5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 0,
+					"source" : "src/drivers"
+				},
+				{
+					"build" : "src/drivers/damiao",
+					"jsonFile" : "directory-src.drivers.damiao-Release-bd2a3f5932189a82769c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "src/drivers/damiao",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "src/protocol",
+					"childIndexes" : 
+					[
+						7
+					],
+					"jsonFile" : "directory-src.protocol-Release-e2dbaf013debbf9929df.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 0,
+					"source" : "src/protocol"
+				},
+				{
+					"build" : "src/protocol/damiao",
+					"jsonFile" : "directory-src.protocol.damiao-Release-1a00102ea119ed650e01.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "src/protocol/damiao",
+					"targetIndexes" : 
+					[
+						18
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					],
+					"name" : "damiao_imu",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_damiao_imu_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_damiao_imu_egg-Release-304e9f514e6c2f68a562.json",
+					"name" : "ament_cmake_python_build_damiao_imu_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_damiao_imu::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_damiao_imu-Release-427d176c2299fff88ae5.json",
+					"name" : "ament_cmake_python_copy_damiao_imu",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu-Release-bbc00f9edf24800f093c.json",
+					"name" : "damiao_imu",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__cpp-Release-352198dcf3d03d611bc1.json",
+					"name" : "damiao_imu__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "damiao_imu__py::@463d4dcd2c2089975f89",
+					"jsonFile" : "target-damiao_imu__py-Release-d25385626ade7bfbc2ba.json",
+					"name" : "damiao_imu__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_generator_c-Release-25d47a28ce176364f26e.json",
+					"name" : "damiao_imu__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_generator_py-Release-1d652af4df7d63fbd61a.json",
+					"name" : "damiao_imu__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_generator_type_description-Release-5abb68900d8fa6c58ae5.json",
+					"name" : "damiao_imu__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_c-Release-bf28e6f1040b23c45fb0.json",
+					"name" : "damiao_imu__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_cpp-Release-5e09ef741a0b3afb3abe.json",
+					"name" : "damiao_imu__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_fastrtps_c-Release-e3044a59774cf9270010.json",
+					"name" : "damiao_imu__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_fastrtps_cpp-Release-8a9ad05b57fe379c4f20.json",
+					"name" : "damiao_imu__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_introspection_c-Release-76440a8e6d1667505eb8.json",
+					"name" : "damiao_imu__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu__rosidl_typesupport_introspection_cpp-Release-7bf7213ce825f0d92f1b.json",
+					"name" : "damiao_imu__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "damiao_imu__rs::@18a570d933e7b4f325a3",
+					"jsonFile" : "target-damiao_imu__rs-Release-20148817c0d190a3d719.json",
+					"name" : "damiao_imu__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "damiao_imu_driver::@f5faa987d5d09765164c",
+					"jsonFile" : "target-damiao_imu_driver-Release-333789141bcad2e7757d.json",
+					"name" : "damiao_imu_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_lib-Release-c3c2ba81913620b0217b.json",
+					"name" : "damiao_imu_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_node-Release-5645f141f33f6801cf0b.json",
+					"name" : "damiao_imu_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "damiao_imu_protocol::@6f4db55ac23cc4d89b97",
+					"jsonFile" : "target-damiao_imu_protocol-Release-3692b702c8a5ce897c9a.json",
+					"name" : "damiao_imu_protocol",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_s__rosidl_typesupport_c-Release-366cb2167241a15f9fef.json",
+					"name" : "damiao_imu_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_s__rosidl_typesupport_fastrtps_c-Release-18b51d65280743bac184.json",
+					"name" : "damiao_imu_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_s__rosidl_typesupport_introspection_c-Release-ec39c7ec2deeb012740b.json",
+					"name" : "damiao_imu_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "damiao_imu_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-damiao_imu_uninstall-Release-305229f330af2f117c0f.json",
+					"name" : "damiao_imu_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-c2ef0fc1b8125a73dd8e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rp/imu/damiao_imu/build/damiao_imu",
+		"source" : "/home/rp/imu/damiao_imu"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

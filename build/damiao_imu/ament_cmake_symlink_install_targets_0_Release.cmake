@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rp/imu/build/damiao_imu/rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "damiao_imu_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.14/site-packages/damiao_imu")

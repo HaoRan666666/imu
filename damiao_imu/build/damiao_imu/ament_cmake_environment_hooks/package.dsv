@@ -1,0 +1,4 @@
+source;share/damiao_imu/local_setup.bash
+source;share/damiao_imu/local_setup.dsv
+source;share/damiao_imu/local_setup.sh
+source;share/damiao_imu/local_setup.zsh

@@ -1,0 +1,332 @@
+[0.000000] (-) TimerEvent: {}
+[0.000082] (damiao_imu) JobQueued: {'identifier': 'damiao_imu', 'dependencies': OrderedDict()}
+[0.000113] (damiao_imu) JobStarted: {'identifier': 'damiao_imu'}
+[0.003457] (damiao_imu) JobProgress: {'identifier': 'damiao_imu', 'progress': 'cmake'}
+[0.003940] (damiao_imu) Command: {'cmd': ['/usr/bin/cmake', '/home/rp/imu/damiao_imu', '-DCMAKE_INSTALL_PREFIX=/home/rp/imu/damiao_imu/install/damiao_imu'], 'cwd': '/home/rp/imu/damiao_imu/build/damiao_imu', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/rp', 'ANTHROPIC_MODEL': 'deepseek-v4-pro', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'AI_AGENT': 'claude-code_2-1-221_agent', 'USER': 'rp', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","messagesFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8/nls.messages.json","corruptMarkerFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","_cacheRoot":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_resolvedLanguagePackCoreLocation":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8","_corruptedFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.221', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/rp', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/rp/imu', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-54f496f8-1.12-main.sock', 'ANTHROPIC_DEFAULT_SONNET_MODEL': 'deepseek-v4-pro', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '2141', 'SYSTEMD_EXEC_PID': '2481', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CONDA_ROOT': '/home/rp/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3461', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': 'file:///home/rp/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.131.2026072717/translations/extensions/vscode.json-language-features.i18n.json', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'rp', 'JOURNAL_STREAM': '10:24769', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rp', 'ANTHROPIC_BASE_URL': 'https://ai-gateway.roboparty.com/anthropic', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTHROPIC_DEFAULT_OPUS_MODEL': 'deepseek-v4-pro', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/rp/.local/bin:/home/rp/.local/bin:/home/rp/miniconda3/bin:/home/rp/miniconda3/condabin:/home/rp/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/rp:@/tmp/.ICE-unix/2450,unix/rp:/tmp/.ICE-unix/2450', 'INVOCATION_ID': 'bb181934eefb4371b83a12fba7871380', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'high', 'DISPLAY': ':1', 'CLAUDE_PID': '18118', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL': 'deepseek-v4-flash', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/rp/miniconda3/bin/python', 'SHELL': '/bin/bash', 'ANTHROPIC_AUTH_TOKEN': 'sk-22wddNM31A3aenJfWzoV2Q', 'MXC_BIN_DIR': '/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '0cc6f61c-3db4-4871-ae49-e25c09eb3306', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rp/imu/damiao_imu/build/damiao_imu', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/rp/.config/Code/CachedData/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/rp/.vscode/extensions/anthropic.claude-code-2.1.221-linux-x64/resources/native-binary/claude', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'CONDA_PREFIX': '/home/rp/miniconda3', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '3461'}), 'shell': False}
+[0.016404] (damiao_imu) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.086852] (damiao_imu) StdoutLine: {'line': b'-- Found Python3: /home/rp/miniconda3/bin/python3 (found version "3.14.6") found components: Interpreter \n'}
+[0.099223] (-) TimerEvent: {}
+[0.149997] (damiao_imu) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.170436] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.177072] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.185219] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.194433] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.199290] (-) TimerEvent: {}
+[0.230752] (damiao_imu) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.231827] (damiao_imu) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.273755] (damiao_imu) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.284476] (damiao_imu) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[0.296263] (damiao_imu) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.299457] (-) TimerEvent: {}
+[0.334772] (damiao_imu) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.341870] (damiao_imu) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.361514] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.368594] (damiao_imu) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.399507] (-) TimerEvent: {}
+[0.499665] (-) TimerEvent: {}
+[0.599910] (-) TimerEvent: {}
+[0.700164] (-) TimerEvent: {}
+[0.709418] (damiao_imu) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.800390] (-) TimerEvent: {}
+[0.900703] (-) TimerEvent: {}
+[1.000947] (-) TimerEvent: {}
+[1.097100] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.101117] (-) TimerEvent: {}
+[1.201279] (-) TimerEvent: {}
+[1.252088] (damiao_imu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.253462] (damiao_imu) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.301394] (-) TimerEvent: {}
+[1.321183] (damiao_imu) StdoutLine: {'line': b'-- Found PythonExtra: /home/rp/miniconda3/bin/python3  \n'}
+[1.401495] (-) TimerEvent: {}
+[1.502504] (-) TimerEvent: {}
+[1.602671] (-) TimerEvent: {}
+[1.635207] (damiao_imu) StdoutLine: {'line': b'-- Found Python3: /home/rp/miniconda3/bin/python3 (found version "3.14.6") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.684981] (damiao_imu) StdoutLine: {'line': b'-- Found Python3: /home/rp/miniconda3/bin/python3 (found version "3.14.6") found components: Interpreter \n'}
+[1.693234] (damiao_imu) StdoutLine: {'line': b'-- Configuring done (1.7s)\n'}
+[1.702815] (-) TimerEvent: {}
+[1.720700] (damiao_imu) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.728696] (damiao_imu) StdoutLine: {'line': b'-- Build files have been written to: /home/rp/imu/damiao_imu/build/damiao_imu\n'}
+[1.737001] (damiao_imu) CommandEnded: {'returncode': 0}
+[1.737448] (damiao_imu) JobProgress: {'identifier': 'damiao_imu', 'progress': 'build'}
+[1.737465] (damiao_imu) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rp/imu/damiao_imu/build/damiao_imu', '--', '-j14', '-l14'], 'cwd': '/home/rp/imu/damiao_imu/build/damiao_imu', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/rp', 'ANTHROPIC_MODEL': 'deepseek-v4-pro', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'AI_AGENT': 'claude-code_2-1-221_agent', 'USER': 'rp', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","messagesFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8/nls.messages.json","corruptMarkerFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","_cacheRoot":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_resolvedLanguagePackCoreLocation":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8","_corruptedFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.221', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/rp', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/rp/imu', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-54f496f8-1.12-main.sock', 'ANTHROPIC_DEFAULT_SONNET_MODEL': 'deepseek-v4-pro', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '2141', 'SYSTEMD_EXEC_PID': '2481', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CONDA_ROOT': '/home/rp/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3461', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': 'file:///home/rp/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.131.2026072717/translations/extensions/vscode.json-language-features.i18n.json', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'rp', 'JOURNAL_STREAM': '10:24769', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rp', 'ANTHROPIC_BASE_URL': 'https://ai-gateway.roboparty.com/anthropic', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTHROPIC_DEFAULT_OPUS_MODEL': 'deepseek-v4-pro', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/rp/.local/bin:/home/rp/.local/bin:/home/rp/miniconda3/bin:/home/rp/miniconda3/condabin:/home/rp/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/rp:@/tmp/.ICE-unix/2450,unix/rp:/tmp/.ICE-unix/2450', 'INVOCATION_ID': 'bb181934eefb4371b83a12fba7871380', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'high', 'DISPLAY': ':1', 'CLAUDE_PID': '18118', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL': 'deepseek-v4-flash', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/rp/miniconda3/bin/python', 'SHELL': '/bin/bash', 'ANTHROPIC_AUTH_TOKEN': 'sk-22wddNM31A3aenJfWzoV2Q', 'MXC_BIN_DIR': '/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '0cc6f61c-3db4-4871-ae49-e25c09eb3306', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rp/imu/damiao_imu/build/damiao_imu', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/rp/.config/Code/CachedData/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/rp/.vscode/extensions/anthropic.claude-code-2.1.221-linux-x64/resources/native-binary/claude', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'CONDA_PREFIX': '/home/rp/miniconda3', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '3461'}), 'shell': False}
+[1.767552] (damiao_imu) StdoutLine: {'line': b'[  6%] Building CXX object src/protocol/damiao/CMakeFiles/damiao_imu_protocol.dir/damiao_serial_port.cpp.o\n'}
+[1.767705] (damiao_imu) StdoutLine: {'line': b'[  6%] Generating Rust code for ROS interfaces\n'}
+[1.767749] (damiao_imu) StdoutLine: {'line': b'[  6%] Generating type hashes for ROS interfaces\n'}
+[1.772834] (damiao_imu) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_damiao_imu\n'}
+[1.802932] (-) TimerEvent: {}
+[1.903111] (-) TimerEvent: {}
+[1.913328] (damiao_imu) StdoutLine: {'line': b'[  6%] Built target damiao_imu__rosidl_generator_type_description\n'}
+[1.919548] (damiao_imu) StdoutLine: {'line': b'[  9%] Generating C code for ROS interfaces\n'}
+[1.924201] (damiao_imu) StdoutLine: {'line': b'[  9%] Built target damiao_imu__rs\n'}
+[1.924900] (damiao_imu) StdoutLine: {'line': b'[ 11%] Generating C++ code for ROS interfaces\n'}
+[1.934532] (damiao_imu) StdoutLine: {'line': b'running egg_info\n'}
+[1.940714] (damiao_imu) StdoutLine: {'line': b'creating damiao_imu.egg-info\n'}
+[1.940893] (damiao_imu) StdoutLine: {'line': b'writing damiao_imu.egg-info/PKG-INFO\n'}
+[1.940960] (damiao_imu) StdoutLine: {'line': b'writing dependency_links to damiao_imu.egg-info/dependency_links.txt\n'}
+[1.941017] (damiao_imu) StdoutLine: {'line': b'writing top-level names to damiao_imu.egg-info/top_level.txt\n'}
+[1.941073] (damiao_imu) StdoutLine: {'line': b"writing manifest file 'damiao_imu.egg-info/SOURCES.txt'\n"}
+[1.960736] (damiao_imu) StdoutLine: {'line': b"reading manifest file 'damiao_imu.egg-info/SOURCES.txt'\n"}
+[1.961022] (damiao_imu) StdoutLine: {'line': b"writing manifest file 'damiao_imu.egg-info/SOURCES.txt'\n"}
+[1.982760] (damiao_imu) StdoutLine: {'line': b'[ 11%] Built target ament_cmake_python_build_damiao_imu_egg\n'}
+[2.003203] (-) TimerEvent: {}
+[2.077843] (damiao_imu) StdoutLine: {'line': b'[ 13%] Linking CXX static library libdamiao_imu_protocol.a\n'}
+[2.085842] (damiao_imu) StdoutLine: {'line': b'[ 13%] Built target damiao_imu__cpp\n'}
+[2.086289] (damiao_imu) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__description.c.o\n'}
+[2.086327] (damiao_imu) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__type_support.c.o\n'}
+[2.086441] (damiao_imu) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__functions.c.o\n'}
+[2.095681] (damiao_imu) StdoutLine: {'line': b'[ 20%] Built target damiao_imu_protocol\n'}
+[2.103291] (-) TimerEvent: {}
+[2.108247] (damiao_imu) StdoutLine: {'line': b'[ 23%] Building CXX object src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/damiao_imu_driver.cpp.o\n'}
+[2.140058] (damiao_imu) StdoutLine: {'line': b'[ 25%] Linking C shared library libdamiao_imu__rosidl_generator_c.so\n'}
+[2.162174] (damiao_imu) StdoutLine: {'line': b'[ 25%] Built target damiao_imu__rosidl_generator_c\n'}
+[2.168180] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C type support dispatch for ROS interfaces\n'}
+[2.168317] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C++ type support dispatch for ROS interfaces\n'}
+[2.168352] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C++ introspection for ROS interfaces\n'}
+[2.168390] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C type support for eProsima Fast-RTPS\n'}
+[2.168419] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[2.168455] (damiao_imu) StdoutLine: {'line': b'[ 39%] Generating C introspection for ROS interfaces\n'}
+[2.203454] (-) TimerEvent: {}
+[2.303636] (-) TimerEvent: {}
+[2.331324] (damiao_imu) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/damiao_imu/msg/damiao_imu_data__type_support.cpp.o\n'}
+[2.336573] (damiao_imu) StdoutLine: {'line': b'[ 44%] Building C object CMakeFiles/damiao_imu__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/damiao_imu/msg/detail/damiao_imu_data__type_support.c.o\n'}
+[2.342894] (damiao_imu) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/damiao_imu/msg/detail/damiao_imu_data__type_support.cpp.o\n'}
+[2.346695] (damiao_imu) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_c.dir/rosidl_typesupport_c/damiao_imu/msg/damiao_imu_data__type_support.cpp.o\n'}
+[2.347238] (damiao_imu) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/damiao_imu/msg/detail/dds_fastrtps/damiao_imu_data__type_support.cpp.o\n'}
+[2.353610] (damiao_imu) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/damiao_imu/msg/detail/damiao_imu_data__type_support_c.cpp.o\n'}
+[2.361631] (damiao_imu) StdoutLine: {'line': b'[ 55%] Linking C shared library libdamiao_imu__rosidl_typesupport_introspection_c.so\n'}
+[2.375687] (damiao_imu) StdoutLine: {'line': b'[ 58%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_c.so\n'}
+[2.381027] (damiao_imu) StdoutLine: {'line': b'[ 58%] Built target damiao_imu__rosidl_typesupport_introspection_c\n'}
+[2.402095] (damiao_imu) StdoutLine: {'line': b'[ 58%] Built target damiao_imu__rosidl_typesupport_c\n'}
+[2.403697] (-) TimerEvent: {}
+[2.484223] (damiao_imu) StdoutLine: {'line': b'[ 60%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_cpp.so\n'}
+[2.499617] (damiao_imu) StdoutLine: {'line': b'[ 62%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_introspection_cpp.so\n'}
+[2.503802] (-) TimerEvent: {}
+[2.511316] (damiao_imu) StdoutLine: {'line': b'[ 62%] Built target damiao_imu__rosidl_typesupport_cpp\n'}
+[2.526921] (damiao_imu) StdoutLine: {'line': b'[ 62%] Built target damiao_imu__rosidl_typesupport_introspection_cpp\n'}
+[2.560689] (damiao_imu) StdoutLine: {'line': b'[ 65%] Linking CXX static library libdamiao_imu_driver.a\n'}
+[2.579569] (damiao_imu) StdoutLine: {'line': b'[ 65%] Built target damiao_imu_driver\n'}
+[2.590775] (damiao_imu) StdoutLine: {'line': b'[ 67%] Building CXX object CMakeFiles/damiao_imu_lib.dir/src/imu_driver.cpp.o\n'}
+[2.603899] (-) TimerEvent: {}
+[2.610677] (damiao_imu) StdoutLine: {'line': b'[ 69%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_fastrtps_c.so\n'}
+[2.611296] (damiao_imu) StdoutLine: {'line': b'[ 72%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so\n'}
+[2.639278] (damiao_imu) StdoutLine: {'line': b'[ 72%] Built target damiao_imu__rosidl_typesupport_fastrtps_c\n'}
+[2.639418] (damiao_imu) StdoutLine: {'line': b'[ 72%] Built target damiao_imu__rosidl_typesupport_fastrtps_cpp\n'}
+[2.650676] (damiao_imu) StdoutLine: {'line': b'[ 72%] Built target damiao_imu\n'}
+[2.661488] (damiao_imu) StdoutLine: {'line': b'[ 74%] Generating Python code for ROS interfaces\n'}
+[2.704004] (-) TimerEvent: {}
+[2.804174] (-) TimerEvent: {}
+[2.864858] (damiao_imu) StdoutLine: {'line': b'[ 74%] Built target damiao_imu__py\n'}
+[2.877947] (damiao_imu) StdoutLine: {'line': b'[ 76%] Building C object CMakeFiles/damiao_imu__rosidl_generator_py.dir/rosidl_generator_py/damiao_imu/msg/_damiao_imu_data_s.c.o\n'}
+[2.888337] (damiao_imu) StdoutLine: {'line': b'[ 79%] Linking CXX static library libdamiao_imu_lib.a\n'}
+[2.904277] (-) TimerEvent: {}
+[2.909373] (damiao_imu) StdoutLine: {'line': b'[ 79%] Built target damiao_imu_lib\n'}
+[2.922575] (damiao_imu) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/damiao_imu_node.dir/src_node/damiao_imu_node.cpp.o\n'}
+[2.995098] (damiao_imu) StdoutLine: {'line': b'[ 83%] Linking C shared library libdamiao_imu__rosidl_generator_py.so\n'}
+[3.004376] (-) TimerEvent: {}
+[3.023187] (damiao_imu) StdoutLine: {'line': b'[ 83%] Built target damiao_imu__rosidl_generator_py\n'}
+[3.035471] (damiao_imu) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_c.c.o\n'}
+[3.035614] (damiao_imu) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[3.035653] (damiao_imu) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[3.101901] (damiao_imu) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.102051] (damiao_imu) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so\n'}
+[3.102093] (damiao_imu) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so\n'}
+[3.104444] (-) TimerEvent: {}
+[3.121755] (damiao_imu) StdoutLine: {'line': b'[ 97%] Built target damiao_imu_s__rosidl_typesupport_c\n'}
+[3.121896] (damiao_imu) StdoutLine: {'line': b'[ 97%] Built target damiao_imu_s__rosidl_typesupport_fastrtps_c\n'}
+[3.121935] (damiao_imu) StdoutLine: {'line': b'[ 97%] Built target damiao_imu_s__rosidl_typesupport_introspection_c\n'}
+[3.204621] (-) TimerEvent: {}
+[3.304920] (-) TimerEvent: {}
+[3.405311] (-) TimerEvent: {}
+[3.505561] (-) TimerEvent: {}
+[3.605758] (-) TimerEvent: {}
+[3.706003] (-) TimerEvent: {}
+[3.806287] (-) TimerEvent: {}
+[3.906676] (-) TimerEvent: {}
+[4.006928] (-) TimerEvent: {}
+[4.107149] (-) TimerEvent: {}
+[4.207378] (-) TimerEvent: {}
+[4.307571] (-) TimerEvent: {}
+[4.407843] (-) TimerEvent: {}
+[4.508104] (-) TimerEvent: {}
+[4.608476] (-) TimerEvent: {}
+[4.708667] (-) TimerEvent: {}
+[4.808975] (-) TimerEvent: {}
+[4.909211] (-) TimerEvent: {}
+[5.009495] (-) TimerEvent: {}
+[5.109661] (-) TimerEvent: {}
+[5.209811] (-) TimerEvent: {}
+[5.309959] (-) TimerEvent: {}
+[5.410234] (-) TimerEvent: {}
+[5.510492] (-) TimerEvent: {}
+[5.610661] (-) TimerEvent: {}
+[5.710900] (-) TimerEvent: {}
+[5.811049] (-) TimerEvent: {}
+[5.911276] (-) TimerEvent: {}
+[6.011449] (-) TimerEvent: {}
+[6.111652] (-) TimerEvent: {}
+[6.211811] (-) TimerEvent: {}
+[6.216792] (damiao_imu) StdoutLine: {'line': b'[100%] Linking CXX executable damiao_imu_node\n'}
+[6.293759] (damiao_imu) StdoutLine: {'line': b'[100%] Built target damiao_imu_node\n'}
+[6.300582] (damiao_imu) CommandEnded: {'returncode': 0}
+[6.301204] (damiao_imu) JobProgress: {'identifier': 'damiao_imu', 'progress': 'install'}
+[6.306502] (damiao_imu) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rp/imu/damiao_imu/build/damiao_imu'], 'cwd': '/home/rp/imu/damiao_imu/build/damiao_imu', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/rp', 'ANTHROPIC_MODEL': 'deepseek-v4-pro', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'AI_AGENT': 'claude-code_2-1-221_agent', 'USER': 'rp', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","messagesFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8/nls.messages.json","corruptMarkerFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/tcf.json","_cacheRoot":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn","_resolvedLanguagePackCoreLocation":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8","_corruptedFile":"/home/rp/.config/Code/clp/5b0b321b159f69c74a0e0361d5dec4ec.zh-cn/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.221', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/rp', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/rp/imu', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-54f496f8-1.12-main.sock', 'ANTHROPIC_DEFAULT_SONNET_MODEL': 'deepseek-v4-pro', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '2141', 'SYSTEMD_EXEC_PID': '2481', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', '_CONDA_ROOT': '/home/rp/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3461', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': 'file:///home/rp/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.131.2026072717/translations/extensions/vscode.json-language-features.i18n.json', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'rp', 'JOURNAL_STREAM': '10:24769', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rp', 'ANTHROPIC_BASE_URL': 'https://ai-gateway.roboparty.com/anthropic', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'ANTHROPIC_DEFAULT_OPUS_MODEL': 'deepseek-v4-pro', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/rp/.local/bin:/home/rp/.local/bin:/home/rp/miniconda3/bin:/home/rp/miniconda3/condabin:/home/rp/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/rp:@/tmp/.ICE-unix/2450,unix/rp:/tmp/.ICE-unix/2450', 'INVOCATION_ID': 'bb181934eefb4371b83a12fba7871380', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'high', 'DISPLAY': ':1', 'CLAUDE_PID': '18118', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL': 'deepseek-v4-flash', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/rp/miniconda3/bin/python', 'SHELL': '/bin/bash', 'ANTHROPIC_AUTH_TOKEN': 'sk-22wddNM31A3aenJfWzoV2Q', 'MXC_BIN_DIR': '/usr/share/code/resources/app/node_modules.asar.unpacked/@microsoft/mxc-sdk/bin', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '0cc6f61c-3db4-4871-ae49-e25c09eb3306', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rp/imu/damiao_imu/build/damiao_imu', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/rp/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/rp/.config/Code/CachedData/8a7abeba6e03ea3af87bfbce9a1b7e48fed567b8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/rp/.vscode/extensions/anthropic.claude-code-2.1.221-linux-x64/resources/native-binary/claude', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'CONDA_PREFIX': '/home/rp/miniconda3', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '3461'}), 'shell': False}
+[6.311598] (damiao_imu) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[6.311745] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/ament_index/resource_index/rosidl_interfaces/damiao_imu\n'}
+[6.311845] (-) TimerEvent: {}
+[6.311856] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.json\n'}
+[6.311895] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.311991] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.312021] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.312050] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__functions.h\n'}
+[6.312078] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__description.c\n'}
+[6.312136] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.h\n'}
+[6.312163] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.c\n'}
+[6.312188] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__functions.c\n'}
+[6.312214] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__struct.h\n'}
+[6.312241] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/damiao_imu_data.h\n'}
+[6.312268] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.312328] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/library_path.sh\n'}
+[6.312355] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/library_path.dsv\n'}
+[6.312380] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_c.so\n'}
+[6.312475] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_c.so" to ""\n'}
+[6.312548] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.312577] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.312604] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.312630] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_fastrtps_c.h\n'}
+[6.312676] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.312702] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_c.so\n'}
+[6.312768] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.312818] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.312844] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.312872] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/damiao_imu_data.hpp\n'}
+[6.312920] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.312961] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.hpp\n'}
+[6.312985] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__builder.hpp\n'}
+[6.313008] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__traits.hpp\n'}
+[6.313052] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__struct.hpp\n'}
+[6.313092] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.313149] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.313177] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.313221] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.313248] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.313276] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.313327] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/dds_fastrtps\n'}
+[6.313352] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.313425] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[6.313477] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.313505] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.313532] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.313590] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_introspection_c.h\n'}
+[6.313618] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.c\n'}
+[6.313644] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.313686] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_c.so\n'}
+[6.313743] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.313770] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_c.so\n'}
+[6.313857] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_c.so" to ""\n'}
+[6.313915] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu\n'}
+[6.313941] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg\n'}
+[6.313967] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail\n'}
+[6.313993] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.cpp\n'}
+[6.314038] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.314062] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_cpp.so\n'}
+[6.314131] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[6.314174] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_cpp.so\n'}
+[6.314275] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_cpp.so" to ""\n'}
+[6.314320] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/pythonpath.sh\n'}
+[6.314365] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/pythonpath.dsv\n'}
+[6.314409] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.14.egg-info\n'}
+[6.314460] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.14.egg-info/top_level.txt\n'}
+[6.314505] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.14.egg-info/PKG-INFO\n'}
+[6.314549] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.14.egg-info/SOURCES.txt\n'}
+[6.314594] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.14.egg-info/dependency_links.txt\n'}
+[6.314672] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu\n'}
+[6.314699] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/__init__.py\n'}
+[6.314745] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg\n'}
+[6.314772] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/__init__.py\n'}
+[6.314816] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data.py\n'}
+[6.314845] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data_s.c\n'}
+[6.314889] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.314935] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so\n'}
+[6.314981] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.315027] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.315075] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so\n'}
+[6.315116] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_c.c\n'}
+[6.345098] (damiao_imu) StdoutLine: {'line': b"Listing '/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu'...\n"}
+[6.345233] (damiao_imu) StdoutLine: {'line': b"Compiling '/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/__init__.py'...\n"}
+[6.345269] (damiao_imu) StdoutLine: {'line': b"Listing '/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg'...\n"}
+[6.345302] (damiao_imu) StdoutLine: {'line': b"Compiling '/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/__init__.py'...\n"}
+[6.345332] (damiao_imu) StdoutLine: {'line': b"Compiling '/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data.py'...\n"}
+[6.349757] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.349879] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.349960] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so\n'}
+[6.350263] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.350346] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so\n'}
+[6.350382] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so" to ""\n'}
+[6.350471] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_py.so\n'}
+[6.350593] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_py.so" to ""\n'}
+[6.350636] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/ament_index/resource_index/rust_packages/damiao_imu\n'}
+[6.350668] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust\n'}
+[6.350698] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/Cargo.toml\n'}
+[6.350728] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/src\n'}
+[6.350805] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/src/msg\n'}
+[6.350833] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/src/msg/rmw.rs\n'}
+[6.350862] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/src/lib.rs\n'}
+[6.350891] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/src/msg.rs\n'}
+[6.350919] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/rust/build.rs\n'}
+[6.350947] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.idl\n'}
+[6.350997] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.msg\n'}
+[6.351022] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include\n'}
+[6.351049] (damiao_imu) StdoutLine: {'line': b'-- Up-to-date: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu\n'}
+[6.351075] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/include/damiao_imu/imu_driver.hpp\n'}
+[6.351102] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu_lib.a\n'}
+[6.351151] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu_driver.a\n'}
+[6.351175] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/libdamiao_imu_protocol.a\n'}
+[6.351219] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/lib/damiao_imu/damiao_imu_node\n'}
+[6.351584] (damiao_imu) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/rp/imu/damiao_imu/install/damiao_imu/lib/damiao_imu/damiao_imu_node" to ""\n'}
+[6.351621] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/launch\n'}
+[6.351662] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/launch/damiao_imu.launch.py\n'}
+[6.351709] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/ament_index/resource_index/package_run_dependencies/damiao_imu\n'}
+[6.351763] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/ament_index/resource_index/parent_prefix_path/damiao_imu\n'}
+[6.351816] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/ament_prefix_path.sh\n'}
+[6.352210] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/ament_prefix_path.dsv\n'}
+[6.352250] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/path.sh\n'}
+[6.352275] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/environment/path.dsv\n'}
+[6.352298] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/local_setup.bash\n'}
+[6.352321] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/local_setup.sh\n'}
+[6.352346] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/local_setup.zsh\n'}
+[6.352369] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/local_setup.dsv\n'}
+[6.352407] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/package.dsv\n'}
+[6.352484] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/ament_index/resource_index/packages/damiao_imu\n'}
+[6.352510] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cExport.cmake\n'}
+[6.352553] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cExport-release.cmake\n'}
+[6.352595] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[6.352620] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[6.352658] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cppExport.cmake\n'}
+[6.352700] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[6.352740] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[6.352793] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cExport.cmake\n'}
+[6.352842] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[6.352901] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cExport.cmake\n'}
+[6.352951] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cExport-release.cmake\n'}
+[6.353008] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[6.353061] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[6.353114] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cppExport.cmake\n'}
+[6.353165] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cppExport-release.cmake\n'}
+[6.353219] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_pyExport.cmake\n'}
+[6.353267] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_pyExport-release.cmake\n'}
+[6.353328] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu-targetsExport.cmake\n'}
+[6.353378] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu-targetsExport-release.cmake\n'}
+[6.353430] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake-extras.cmake\n'}
+[6.353481] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.353531] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.353579] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.353628] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[6.353676] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[6.353736] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[6.353783] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[6.353830] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imuConfig.cmake\n'}
+[6.353868] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imuConfig-version.cmake\n'}
+[6.353921] (damiao_imu) StdoutLine: {'line': b'-- Installing: /home/rp/imu/damiao_imu/install/damiao_imu/share/damiao_imu/package.xml\n'}
+[6.355573] (damiao_imu) CommandEnded: {'returncode': 0}
+[6.364122] (damiao_imu) JobEnded: {'identifier': 'damiao_imu', 'rc': 0}
+[6.364317] (-) EventReactorShutdown: {}

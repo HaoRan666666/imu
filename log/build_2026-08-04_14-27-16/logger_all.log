@@ -1,0 +1,500 @@
+[0.125s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'damiao_imu', '--symlink-install']
+[0.125s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=14, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['damiao_imu'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7b2b69a27dd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b2b69b702c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b2b69b702c0>>)
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.174s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rp/imu'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(damiao_imu) by extension 'ros'
+[0.199s] DEBUG:colcon.colcon_core.package_identification:Package 'damiao_imu' with type 'ros.ament_cmake' and name 'damiao_imu'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(imu) by extension 'ros'
+[0.200s] DEBUG:colcon.colcon_core.package_identification:Package 'imu' with type 'ros.ament_cmake' and name 'roboparty_imu'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/include/imu_ros2/imu_ros2/msg/detail/dds_fastrtps) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/lib/imu_ros2) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/__pycache__) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2/msg/__pycache__) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/local/lib/python3.10/dist-packages/imu_ros2-0.1.0-py3.10.egg-info) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/package_run_dependencies) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/packages) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/parent_prefix_path) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/ament_index/resource_index/rosidl_interfaces) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/colcon-core/packages) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(imu_ros2/share/imu_ros2) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'imu_ros2/share/imu_ros2' with type 'ros.ament_cmake' and name 'imu_ros2'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.227s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'imu_ros2' in 'imu_ros2/share/imu_ros2'
+[0.227s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'roboparty_imu' in 'imu'
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'damiao_imu' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'damiao_imu' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rp/imu/build/damiao_imu', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rp/imu/install/damiao_imu', 'merge_install': False, 'path': '/home/rp/imu/damiao_imu', 'symlink_install': True, 'test_result_base': None}
+[0.229s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.230s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.230s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rp/imu/damiao_imu' with build type 'ament_cmake'
+[0.230s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rp/imu/damiao_imu'
+[0.232s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.232s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.232s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.235s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rp/imu/build/damiao_imu': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rp/imu/install/damiao_imu
+[0.683s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rp/imu/build/damiao_imu' returned '1': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rp/imu/install/damiao_imu
+[0.691s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(damiao_imu)
+[0.694s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu' for CMake module files
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu' for CMake config files
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu/bin'
+[0.695s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu/lib/pkgconfig/damiao_imu.pc'
+[0.696s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu/lib/python3.12/site-packages'
+[0.697s] Level 1:colcon.colcon_core.environment:checking '/home/rp/imu/install/damiao_imu/bin'
+[0.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/rp/imu/install/damiao_imu/share/damiao_imu/package.ps1'
+[0.697s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rp/imu/install/damiao_imu/share/damiao_imu/package.dsv'
+[0.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/rp/imu/install/damiao_imu/share/damiao_imu/package.sh'
+[0.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/rp/imu/install/damiao_imu/share/damiao_imu/package.bash'
+[0.699s] INFO:colcon.colcon_core.shell:Creating package script '/home/rp/imu/install/damiao_imu/share/damiao_imu/package.zsh'
+[0.699s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rp/imu/install/damiao_imu/share/colcon-core/packages/damiao_imu)
+[0.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.709s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[0.709s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.719s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.719s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.739s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.740s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rp/imu/install/local_setup.ps1'
+[0.740s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rp/imu/install/_local_setup_util_ps1.py'
+[0.741s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rp/imu/install/setup.ps1'
+[0.742s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rp/imu/install/local_setup.sh'
+[0.742s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rp/imu/install/_local_setup_util_sh.py'
+[0.742s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rp/imu/install/setup.sh'
+[0.743s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rp/imu/install/local_setup.bash'
+[0.743s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rp/imu/install/setup.bash'
+[0.743s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rp/imu/install/local_setup.zsh'
+[0.744s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rp/imu/install/setup.zsh'

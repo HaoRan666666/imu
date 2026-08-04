@@ -1,0 +1,1 @@
+/home/rp/imu/damiao_imu/msg/DamiaoImuData.msg

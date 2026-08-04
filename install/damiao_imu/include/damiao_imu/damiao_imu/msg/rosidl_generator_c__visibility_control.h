@@ -1,0 +1,1 @@
+/home/rp/imu/build/damiao_imu/rosidl_generator_c/damiao_imu/msg/rosidl_generator_c__visibility_control.h

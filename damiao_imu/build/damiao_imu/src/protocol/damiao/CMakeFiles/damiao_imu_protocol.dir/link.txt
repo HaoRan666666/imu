@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdamiao_imu_protocol.a CMakeFiles/damiao_imu_protocol.dir/damiao_serial_port.cpp.o
+/usr/bin/ranlib libdamiao_imu_protocol.a

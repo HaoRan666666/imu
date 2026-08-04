@@ -1,0 +1,244 @@
+[0.009s] Invoking command in '/home/rp/imu/build/damiao_imu': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DPython3_ROOT_DIR=/usr -DPython3_EXECUTABLE=/usr/bin/python3.12 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rp/imu/install/damiao_imu
+[0.019s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.079s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.083s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.099s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.104s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.110s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.117s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.154s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.154s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.189s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.224s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.231s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.250s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.255s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.413s] -- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.543s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.593s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.595s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.799s] -- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[0.839s] -- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter 
+[0.856s] -- Configuring done (0.8s)
+[0.897s] -- Generating done (0.0s)
+[0.905s] -- Build files have been written to: /home/rp/imu/build/damiao_imu
+[0.913s] Invoked command in '/home/rp/imu/build/damiao_imu' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DPython3_ROOT_DIR=/usr -DPython3_EXECUTABLE=/usr/bin/python3.12 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rp/imu/install/damiao_imu
+[0.914s] Invoking command in '/home/rp/imu/build/damiao_imu': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rp/imu/build/damiao_imu --clean-first -- -j14 -l14
+[1.061s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.120s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.124s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.140s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.144s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.151s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.158s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.194s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.195s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.227s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.261s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.267s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.286s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.291s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.449s] -- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.575s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.626s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.627s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.784s] -- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.820s] -- Found Python3: /usr/bin/python3.12 (found version "3.12.3") found components: Interpreter 
+[1.828s] -- Configuring done (0.8s)
+[1.855s] -- Generating done (0.0s)
+[1.863s] -- Build files have been written to: /home/rp/imu/build/damiao_imu
+[1.889s] [  6%] Generating Rust code for ROS interfaces
+[1.889s] [  6%] Building CXX object src/protocol/damiao/CMakeFiles/damiao_imu_protocol.dir/damiao_serial_port.cpp.o
+[1.889s] [  6%] Generating type hashes for ROS interfaces
+[1.893s] [  6%] Built target ament_cmake_python_symlink_damiao_imu
+[1.997s] running egg_info
+[2.004s] writing damiao_imu.egg-info/PKG-INFO
+[2.004s] writing dependency_links to damiao_imu.egg-info/dependency_links.txt
+[2.005s] writing top-level names to damiao_imu.egg-info/top_level.txt
+[2.014s] [  6%] Built target damiao_imu__rosidl_generator_type_description
+[2.021s] [  9%] Generating C code for ROS interfaces
+[2.027s] [ 11%] Generating C++ code for ROS interfaces
+[2.027s] [ 11%] Built target damiao_imu__rs
+[2.027s] reading manifest file 'damiao_imu.egg-info/SOURCES.txt'
+[2.028s] writing manifest file 'damiao_imu.egg-info/SOURCES.txt'
+[2.046s] [ 11%] Built target ament_cmake_python_build_damiao_imu_egg
+[2.173s] [ 11%] Built target damiao_imu__cpp
+[2.179s] [ 18%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__type_support.c.o
+[2.180s] [ 18%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__description.c.o
+[2.180s] [ 18%] Building C object CMakeFiles/damiao_imu__rosidl_generator_c.dir/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__functions.c.o
+[2.313s] [ 20%] Linking C shared library libdamiao_imu__rosidl_generator_c.so
+[2.337s] [ 20%] Built target damiao_imu__rosidl_generator_c
+[2.340s] [ 23%] Linking CXX static library libdamiao_imu_protocol.a
+[2.343s] [ 34%] Generating C introspection for ROS interfaces
+[2.343s] [ 34%] Generating C type support for eProsima Fast-RTPS
+[2.343s] [ 34%] Generating C type support dispatch for ROS interfaces
+[2.343s] [ 34%] Generating C++ introspection for ROS interfaces
+[2.343s] [ 34%] Generating C++ type support for eProsima Fast-RTPS
+[2.343s] [ 37%] Generating C++ type support dispatch for ROS interfaces
+[2.364s] [ 37%] Built target damiao_imu_protocol
+[2.379s] [ 39%] Building CXX object src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/damiao_imu_driver.cpp.o
+[2.474s] [ 41%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_c.dir/rosidl_typesupport_c/damiao_imu/msg/damiao_imu_data__type_support.cpp.o
+[2.484s] [ 46%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/damiao_imu/msg/detail/damiao_imu_data__type_support.cpp.o
+[2.484s] [ 46%] Building C object CMakeFiles/damiao_imu__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/damiao_imu/msg/detail/damiao_imu_data__type_support.c.o
+[2.490s] [ 48%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/damiao_imu/msg/damiao_imu_data__type_support.cpp.o
+[2.501s] [ 51%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/damiao_imu/msg/detail/damiao_imu_data__type_support_c.cpp.o
+[2.502s] [ 53%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_c.so
+[2.506s] [ 55%] Building CXX object CMakeFiles/damiao_imu__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/damiao_imu/msg/detail/dds_fastrtps/damiao_imu_data__type_support.cpp.o
+[2.508s] [ 58%] Linking C shared library libdamiao_imu__rosidl_typesupport_introspection_c.so
+[2.526s] [ 58%] Built target damiao_imu__rosidl_typesupport_introspection_c
+[2.526s] [ 58%] Built target damiao_imu__rosidl_typesupport_c
+[2.639s] [ 60%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_introspection_cpp.so
+[2.646s] [ 62%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_cpp.so
+[2.664s] [ 62%] Built target damiao_imu__rosidl_typesupport_introspection_cpp
+[2.673s] [ 62%] Built target damiao_imu__rosidl_typesupport_cpp
+[2.761s] [ 67%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so
+[2.761s] [ 67%] Linking CXX shared library libdamiao_imu__rosidl_typesupport_fastrtps_c.so
+[2.790s] [ 67%] Built target damiao_imu__rosidl_typesupport_fastrtps_c
+[2.790s] [ 67%] Built target damiao_imu__rosidl_typesupport_fastrtps_cpp
+[2.801s] [ 67%] Built target damiao_imu
+[2.812s] [ 69%] Generating Python code for ROS interfaces
+[2.841s] [ 72%] Linking CXX static library libdamiao_imu_driver.a
+[2.859s] [ 72%] Built target damiao_imu_driver
+[2.870s] [ 74%] Building CXX object CMakeFiles/damiao_imu_lib.dir/src/imu_driver.cpp.o
+[3.005s] [ 74%] Built target damiao_imu__py
+[3.017s] [ 76%] Building C object CMakeFiles/damiao_imu__rosidl_generator_py.dir/rosidl_generator_py/damiao_imu/msg/_damiao_imu_data_s.c.o
+[3.132s] [ 79%] Linking C shared library libdamiao_imu__rosidl_generator_py.so
+[3.158s] [ 81%] Linking CXX static library libdamiao_imu_lib.a
+[3.159s] [ 81%] Built target damiao_imu__rosidl_generator_py
+[3.171s] [ 83%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_introspection_c.c.o
+[3.171s] [ 86%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_c.c.o
+[3.171s] [ 88%] Building C object CMakeFiles/damiao_imu_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[3.178s] [ 88%] Built target damiao_imu_lib
+[3.190s] [ 90%] Building CXX object CMakeFiles/damiao_imu_node.dir/src_node/damiao_imu_node.cpp.o
+[3.236s] [ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so
+[3.236s] [ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so
+[3.236s] [ 97%] Linking C shared module rosidl_generator_py/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so
+[3.255s] [ 97%] Built target damiao_imu_s__rosidl_typesupport_c
+[3.255s] [ 97%] Built target damiao_imu_s__rosidl_typesupport_fastrtps_c
+[3.255s] [ 97%] Built target damiao_imu_s__rosidl_typesupport_introspection_c
+[6.661s] [100%] Linking CXX executable damiao_imu_node
+[6.758s] [100%] Built target damiao_imu_node
+[6.765s] Invoked command in '/home/rp/imu/build/damiao_imu' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rp/imu/build/damiao_imu --clean-first -- -j14 -l14
+[6.770s] Invoking command in '/home/rp/imu/build/damiao_imu': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rp/imu/build/damiao_imu
+[6.774s] -- Install configuration: "Release"
+[6.775s] -- Execute custom install script
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/ament_index/resource_index/rosidl_interfaces/damiao_imu
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.json
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/damiao_imu_data.h
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__functions.h
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__struct.h
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.h
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_generator_c__visibility_control.h
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/library_path.sh
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/library_path.dsv
+[6.775s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_fastrtps_c.h
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/damiao_imu_data.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__builder.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__struct.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__traits.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__type_support.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_introspection_c.h
+[6.776s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.777s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/damiao_imu/msg/detail/damiao_imu_data__rosidl_typesupport_introspection_cpp.hpp
+[6.777s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/pythonpath.sh
+[6.777s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/pythonpath.dsv
+[6.777s] -- Symlinking: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.12.egg-info/PKG-INFO
+[6.782s] -- Symlinking: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.12.egg-info/SOURCES.txt
+[6.786s] -- Symlinking: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.12.egg-info/dependency_links.txt
+[6.791s] -- Symlinking: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu-1.0.0-py3.12.egg-info/top_level.txt
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/__init__.py
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_c.c
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/_damiao_imu_s.ep.rosidl_typesupport_introspection_c.c
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so
+[6.795s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/__init__.py
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data.py
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data_s.c
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_fastrtps_c.so
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_introspection_c.so
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/damiao_imu_s__rosidl_typesupport_c.so
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/ament_index/resource_index/rust_packages/damiao_imu
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/rust/Cargo.toml
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/rust/build.rs
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/rust/src/lib.rs
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/rust/src/msg.rs
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/rust/src/msg/rmw.rs
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.idl
+[6.796s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/msg/DamiaoImuData.msg
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/include/damiao_imu/imu_driver.hpp
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/launch/damiao_imu.launch.py
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/ament_index/resource_index/package_run_dependencies/damiao_imu
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/ament_index/resource_index/parent_prefix_path/damiao_imu
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/ament_prefix_path.sh
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/ament_prefix_path.dsv
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/path.sh
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/environment/path.dsv
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/local_setup.bash
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/local_setup.sh
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/local_setup.zsh
+[6.797s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/local_setup.dsv
+[6.797s] -- Symlinking: /home/rp/imu/install/damiao_imu/share/damiao_imu/package.dsv
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/ament_index/resource_index/packages/damiao_imu
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_libraries-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/ament_cmake_export_targets-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imuConfig.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imuConfig-version.cmake
+[6.802s] -- Up-to-date symlink: /home/rp/imu/install/damiao_imu/share/damiao_imu/package.xml
+[6.802s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_c.so
+[6.803s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_c.so" to ""
+[6.803s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_c.so
+[6.803s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_c.so" to ""
+[6.803s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so
+[6.803s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.804s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_c.so
+[6.804s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_c.so" to ""
+[6.804s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_c.so
+[6.804s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_c.so" to ""
+[6.804s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_cpp.so
+[6.804s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_introspection_cpp.so" to ""
+[6.804s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_cpp.so
+[6.804s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_typesupport_cpp.so" to ""
+[6.828s] Listing '/home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu'...
+[6.828s] Compiling '/home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/__init__.py'...
+[6.828s] Listing '/home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg'...
+[6.828s] Compiling '/home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/__init__.py'...
+[6.829s] Compiling '/home/rp/imu/install/damiao_imu/lib/python3.14/site-packages/damiao_imu/msg/_damiao_imu_data.py'...
+[6.832s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_py.so
+[6.832s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/libdamiao_imu__rosidl_generator_py.so" to ""
+[6.832s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu_lib.a
+[6.832s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu_driver.a
+[6.832s] -- Installing: /home/rp/imu/install/damiao_imu/lib/libdamiao_imu_protocol.a
+[6.832s] -- Installing: /home/rp/imu/install/damiao_imu/lib/damiao_imu/damiao_imu_node
+[6.833s] -- Set non-toolchain portion of runtime path of "/home/rp/imu/install/damiao_imu/lib/damiao_imu/damiao_imu_node" to ""
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cExport-release.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cExport-release.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_cppExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cExport-release.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cExport.cmake
+[6.833s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cExport-release.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cppExport.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_introspection_cppExport-release.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cppExport.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu__rosidl_typesupport_cppExport-release.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_pyExport.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/export_damiao_imu__rosidl_generator_pyExport-release.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu-targetsExport.cmake
+[6.834s] -- Up-to-date: /home/rp/imu/install/damiao_imu/share/damiao_imu/cmake/damiao_imu-targetsExport-release.cmake
+[6.836s] Invoked command in '/home/rp/imu/build/damiao_imu' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rp/imu/build/damiao_imu

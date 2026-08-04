@@ -1,0 +1,33 @@
+[  4%] Built target damiao_imu__rosidl_generator_type_description
+[  4%] Built target damiao_imu__rs
+[  9%] Built target damiao_imu_protocol
+[  9%] Built target ament_cmake_python_copy_damiao_imu
+[ 16%] Built target damiao_imu__cpp
+[ 23%] Built target damiao_imu__rosidl_generator_c
+[ 25%] [32mBuilding CXX object src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/damiao_imu_driver.cpp.o[0m
+[ 67%] Built target damiao_imu__rosidl_typesupport_fastrtps_c
+[ 67%] Built target damiao_imu__rosidl_typesupport_introspection_cpp
+[ 67%] Built target damiao_imu__rosidl_typesupport_c
+[ 67%] Built target damiao_imu__rosidl_typesupport_cpp
+[ 67%] Built target damiao_imu__rosidl_typesupport_introspection_c
+[ 67%] Built target damiao_imu__rosidl_typesupport_fastrtps_cpp
+[ 67%] Built target damiao_imu
+[ 69%] Built target damiao_imu__py
+[ 74%] Built target damiao_imu__rosidl_generator_py
+[ 88%] Built target damiao_imu_s__rosidl_typesupport_c
+[ 88%] Built target damiao_imu_s__rosidl_typesupport_fastrtps_c
+[ 88%] Built target damiao_imu_s__rosidl_typesupport_introspection_c
+running egg_info
+writing damiao_imu.egg-info/PKG-INFO
+writing dependency_links to damiao_imu.egg-info/dependency_links.txt
+writing top-level names to damiao_imu.egg-info/top_level.txt
+reading manifest file 'damiao_imu.egg-info/SOURCES.txt'
+writing manifest file 'damiao_imu.egg-info/SOURCES.txt'
+[ 88%] Built target ament_cmake_python_build_damiao_imu_egg
+[01m[K/home/rp/imu/damiao_imu/src/drivers/damiao/damiao_imu_driver.cpp:[m[K In member function ‘[01m[Kvoid DamiaoIMUDriver::[01;32m[Kprocess_frame[m[K()[m[K’:
+[01m[K/home/rp/imu/damiao_imu/src/drivers/damiao/damiao_imu_driver.cpp:355:43:[m[K [01;31m[Kerror: [m[K‘[01m[Khdr_buf[m[K’ was not declared in this scope
+  355 |     uint16_t crc_hdr       = damiao_crc16([01;31m[Khdr_buf[m[K, 2 + parser_.data_len);
+      |                                           [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/build.make:76：src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/damiao_imu_driver.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:835：src/drivers/damiao/CMakeFiles/damiao_imu_driver.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

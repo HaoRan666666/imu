@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdamiao_imu_lib.a CMakeFiles/damiao_imu_lib.dir/src/imu_driver.cpp.o
+/usr/bin/ranlib libdamiao_imu_lib.a

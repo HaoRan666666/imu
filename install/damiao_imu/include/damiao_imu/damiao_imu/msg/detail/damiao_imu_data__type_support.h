@@ -1,0 +1,1 @@
+/home/rp/imu/build/damiao_imu/rosidl_generator_c/damiao_imu/msg/detail/damiao_imu_data__type_support.h

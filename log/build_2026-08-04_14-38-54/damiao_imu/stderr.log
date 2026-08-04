@@ -1,0 +1,33 @@
+CMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+  Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+  rosidl_target_interfaces().  i.e:
+
+    rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+    target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+
+Call Stack (most recent call first):
+  CMakeLists.txt:72 (rosidl_target_interfaces)
+
+
+In file included from /usr/include/spdlog/spdlog.h:12,
+                 from /home/rp/imu/damiao_imu/src/protocol/damiao/damiao_serial_port.hpp:19,
+                 from /home/rp/imu/damiao_imu/src/protocol/damiao/damiao_serial_port.cpp:11:
+/usr/include/spdlog/common.h:373:54: error: ‘template<class T, class ... Args> fmt::v12::basic_string_view<Char> spdlog::details::to_string_view’ redeclared as different kind of entity
+  373 | inline fmt::basic_string_view<T> to_string_view(fmt::basic_format_string<T, Args...> fmt)
+      |                                                      ^~~~~~~~~~~~~~~~~~~
+/usr/include/spdlog/common.h:354:45: note: previous declaration ‘constexpr spdlog::string_view_t spdlog::details::to_string_view(spdlog::string_view_t)’
+  354 | SPDLOG_CONSTEXPR_FUNC spdlog::string_view_t to_string_view(spdlog::string_view_t str) SPDLOG_NOEXCEPT
+      |                                             ^~~~~~~~~~~~~~
+/usr/include/spdlog/common.h:373:54: error: ‘basic_format_string’ is not a member of ‘fmt’
+  373 | inline fmt::basic_string_view<T> to_string_view(fmt::basic_format_string<T, Args...> fmt)
+      |                                                      ^~~~~~~~~~~~~~~~~~~
+/usr/include/spdlog/common.h:373:75: error: expected primary-expression before ‘,’ token
+  373 | inline fmt::basic_string_view<T> to_string_view(fmt::basic_format_string<T, Args...> fmt)
+      |                                                                           ^
+/usr/include/spdlog/common.h:373:81: error: expected primary-expression before ‘...’ token
+  373 | inline fmt::basic_string_view<T> to_string_view(fmt::basic_format_string<T, Args...> fmt)
+      |                                                                                 ^~~
+gmake[2]: *** [src/protocol/damiao/CMakeFiles/damiao_imu_protocol.dir/build.make:76：src/protocol/damiao/CMakeFiles/damiao_imu_protocol.dir/damiao_serial_port.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:862：src/protocol/damiao/CMakeFiles/damiao_imu_protocol.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,2 @@
+Invoking command in '/home/rp/imu/damiao_imu/build/damiao_imu': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DCMAKE_INSTALL_PREFIX=/home/rp/imu/damiao_imu/install/damiao_imu
+Invoked command in '/home/rp/imu/damiao_imu/build/damiao_imu' returned '1': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rp/imu/damiao_imu -DCMAKE_INSTALL_PREFIX=/home/rp/imu/damiao_imu/install/damiao_imu
